@@ -1,0 +1,49 @@
+/usr/local/lib/python3.11/dist-packages/statsmodels/stats/diagnostic.py:997: FutureWarning: acorr_lm currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  return acorr_lm(
+                             0              1                 2
+Series            Brent (full)     WTI (full)  Brent (2026 YTD)
+Start               1987-05-21     1986-01-03        2026-01-02
+End                 2026-09-22     2026-09-22        2026-09-22
+N                         9091           9504               183
+Mean (%)              0.020011       0.021547          0.342831
+Std (%)               2.694239       2.815682          4.344459
+Ann. vol (%)         42.769716      44.697563         68.966152
+Skewness             -1.530342      -0.174677         -0.328121
+Excess kurtosis      53.769792      23.050498          1.428107
+Min (%)             -64.369891     -40.639577        -16.763106
+Max (%)              41.202251      42.583241         11.805168
+JB stat          1098707.32012  210453.217453         18.834841
+LB(10) r             26.362557      53.211293          5.078568
+LB(10) p              0.003282            0.0          0.885868
+LB(10) r^2         1724.025573    3077.134894         33.796669
+ARCH-LM(10)        1310.056679    1415.596738         23.677202
+ARCH-LM p                  0.0            0.0          0.008505
+            return_pct  price
+Date                         
+2020-04-21  -64.369891   9.12
+2020-04-22   41.202251  13.77
+1991-01-17  -36.121439  21.10
+2020-04-02   30.161265  20.24
+2020-03-31  -25.638944  14.85
+2020-03-09  -25.517526  35.33
+2020-05-05   22.157369  25.46
+2020-04-09  -22.047068  20.23
+2020-03-18  -20.481066  22.79
+2001-09-24  -19.890648  20.63
+1990-10-22  -19.018371  27.45
+2020-04-03   18.404931  24.33
+2009-01-02   18.129740  42.94
+1998-12-16   17.773229  10.87
+1991-01-10   17.333273  26.58
+2026 path: start 61.35 max 138.21 2026-04-07 min 61.08 2026-01-07 last 114.89
+/home/claude/qfe/code/01_data.py:71: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  j = pd.concat([rv, v], axis=1, keys=["rv", "vix"]).dropna()
+          rv     vix  corr_rv_vix
+2019  32.697  15.388        0.590
+2020  76.773  29.220        0.443
+2021  31.385  19.699        0.091
+2022  44.801  25.641       -0.040
+2023  33.437  16.863        0.173
+2024  26.205  15.580        0.302
+2025  29.708  18.880        0.292
+2026  62.524  18.311        0.253

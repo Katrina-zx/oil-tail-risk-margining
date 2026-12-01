@@ -1,0 +1,191 @@
+/usr/local/lib/python3.11/dist-packages/statsmodels/stats/diagnostic.py:997: FutureWarning: acorr_lm currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  return acorr_lm(
+                             0              1                 2
+Series            Brent (full)     WTI (full)  Brent (2026 YTD)
+Start               1987-05-21     1986-01-03        2026-01-02
+End                 2026-09-22     2026-09-22        2026-09-22
+N                         9091           9504               183
+Mean (%)              0.020011       0.021547          0.342831
+Std (%)               2.694239       2.815682          4.344459
+Ann. vol (%)         42.769716      44.697563         68.966152
+Skewness             -1.530342      -0.174677         -0.328121
+Excess kurtosis      53.769792      23.050498          1.428107
+Min (%)             -64.369891     -40.639577        -16.763106
+Max (%)              41.202251      42.583241         11.805168
+JB stat          1098707.32012  210453.217453         18.834841
+LB(10) r             26.362557      53.211293          5.078568
+LB(10) p              0.003282            0.0          0.885868
+LB(10) r^2         1724.025573    3077.134894         33.796669
+ARCH-LM(10)        1310.056679    1415.596738         23.677202
+ARCH-LM p                  0.0            0.0          0.008505
+            return_pct  price
+Date                         
+2020-04-21  -64.369891   9.12
+2020-04-22   41.202251  13.77
+1991-01-17  -36.121439  21.10
+2020-04-02   30.161265  20.24
+2020-03-31  -25.638944  14.85
+2020-03-09  -25.517526  35.33
+2020-05-05   22.157369  25.46
+2020-04-09  -22.047068  20.23
+2020-03-18  -20.481066  22.79
+2001-09-24  -19.890648  20.63
+1990-10-22  -19.018371  27.45
+2020-04-03   18.404931  24.33
+2009-01-02   18.129740  42.94
+1998-12-16   17.773229  10.87
+1991-01-10   17.333273  26.58
+2026 path: start 61.35 max 138.21 2026-04-07 min 61.08 2026-01-07 last 114.89
+/home/claude/qfe/code/01_data.py:71: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  j = pd.concat([rv, v], axis=1, keys=["rv", "vix"]).dropna()
+          rv     vix  corr_rv_vix
+2019  32.697  15.388        0.590
+2020  76.773  29.220        0.443
+2021  31.385  19.699        0.091
+2022  44.801  25.641       -0.040
+2023  33.437  16.863        0.173
+2024  26.205  15.580        0.302
+2025  29.708  18.880        0.292
+2026  62.524  18.311        0.253
+1997-01-02 0s
+2002-04-10 7s
+2006-11-07 14s
+2010-11-03 21s
+2014-10-30 31s
+2018-10-02 38s
+2022-09-09 45s
+2026-08-26 51s
+done Brent (42114, 7) 52s
+1997-01-03 0s
+2001-10-17 7s
+2006-11-20 15s
+2010-11-18 21s
+2015-01-15 28s
+2019-01-22 36s
+2023-01-19 43s
+done WTI (41496, 7) 49s
+                           0      1        2       3      4      5
+Series                 Brent  Brent    Brent   Brent  Brent  Brent
+Model                     HS   EWMA  GARCH-t  GJR-st    FHS    EVT
+N                       7019   7019     7019    7019   7019   7019
+Viol 1% (%)            1.553  1.966    1.197   1.012  1.069  0.997
+Kupiec p 1%              0.0    0.0    0.108   0.923  0.568  0.982
+Christ. ind p 1%       0.009  0.456    0.996   0.751  0.829  0.732
+Christ. cc p 1%          0.0    0.0    0.275   0.946   0.83  0.943
+DQ p 1%                  0.0    0.0    0.511   0.758  0.657  0.696
+Viol 2.5% (%)          3.049  3.405    2.764   2.322  2.379  2.208
+Kupiec p 2.5%          0.004    0.0    0.164   0.334  0.514   0.11
+Christ. ind p 2.5%     0.003  0.103    0.273   0.281  0.159  0.196
+Christ. cc p 2.5%        0.0    0.0    0.208   0.351  0.299  0.121
+DQ p 2.5%                0.0    0.0    0.071   0.496  0.187  0.141
+Viol upper 1% (%)      1.311  1.482    0.684    0.94  1.054  0.969
+Kupiec p upper 1%      0.013    0.0    0.005   0.612  0.651  0.792
+AS Z2 (ES 2.5%)       -0.324 -0.585   -0.133   0.049  0.025  0.077
+MF mean exc. resid    -0.249 -0.383   -0.065  -0.067 -0.062 -0.122
+MF p                   0.017    0.0    0.157   0.164  0.176  0.056
+Avg FZ0 (2.5%)         2.061  1.886     1.84    1.83  1.834  1.841
+Avg tick loss (1%)     0.112  0.095    0.091    0.09  0.091  0.091
+Basel exc. last 250d       8      4        2       3      3      2
+DM stat vs best (FZ0)  4.785  3.276    1.251     NaN  2.106  1.751
+DM p vs best (FZ0)       0.0  0.001    0.211     NaN  0.035   0.08
+In 90% MCS (FZ0)       False  False     True    True   True   True
+MCS p-value (FZ0)      0.002  0.001     0.29     1.0  0.129  0.215
+In 90% MCS (tick 1%)   False  False     True    True   True   True
+Window   COVID 2020  GFC 2008-09  Hormuz 2026  Oil glut 2014-16  Russia-Ukraine 2022
+Model                                                                               
+EVT            5.83         1.98         0.70              1.42                 1.81
+EWMA           6.80         1.98         1.41              2.84                 1.81
+FHS            4.85         1.59         1.41              1.66                 1.81
+GARCH-t        5.83         1.98         0.70              1.66                 1.81
+GJR-st         3.88         2.38         1.41              1.42                 1.81
+HS            11.65         6.75         4.93              4.74                 0.90
+Window   COVID 2020  GFC 2008-09  Hormuz 2026  Oil glut 2014-16  Russia-Ukraine 2022
+Model                                                                               
+EVT           4.777        2.403        2.401             1.957                2.200
+EWMA          5.370        2.432        2.413             2.106                2.205
+FHS           4.779        2.390        2.443             1.866                2.257
+GARCH-t       5.070        2.440        2.416             1.984                2.199
+GJR-st        4.722        2.389        2.441             1.861                2.251
+HS            9.101        3.421        3.731             2.327                2.175
+Window   COVID 2020  GFC 2008-09  Hormuz 2026  Oil glut 2014-16  Russia-Ukraine 2022
+Model                                                                               
+EVT            0.97         1.98         4.93              1.18                 0.90
+EWMA           0.97         2.38         4.93              1.42                 0.90
+FHS            0.97         2.78         7.04              1.90                 1.36
+GARCH-t        0.97         1.59         3.52              1.18                 0.45
+GJR-st         0.97         1.98         7.04              1.42                 1.36
+HS             9.71         4.37         7.04              3.79                 0.00
+                           0      1        2       3      4      5
+Series                   WTI    WTI      WTI     WTI    WTI    WTI
+Model                     HS   EWMA  GARCH-t  GJR-st    FHS    EVT
+N                       6916   6916     6916    6916   6916   6916
+Viol 1% (%)            1.475  2.111    1.171   0.969  1.041  0.998
+Kupiec p 1%              0.0    0.0    0.164   0.793  0.733  0.985
+Christ. ind p 1%         0.0  0.131    0.018   0.684  0.226  0.722
+Christ. cc p 1%          0.0    0.0    0.023   0.889  0.453  0.939
+DQ p 1%                  0.0    0.0    0.002   0.801  0.531  0.703
+Viol 2.5% (%)          3.094  3.253    2.834   2.386   2.53   2.53
+Kupiec p 2.5%          0.002    0.0    0.081    0.54  0.872  0.872
+Christ. ind p 2.5%       0.0  0.022    0.014   0.321  0.246  0.116
+Christ. cc p 2.5%        0.0    0.0    0.011   0.507  0.504  0.287
+DQ p 2.5%                0.0    0.0    0.013   0.927  0.858  0.294
+Viol upper 1% (%)      1.446  1.258    0.636   0.896  1.056  0.839
+Kupiec p upper 1%        0.0  0.038    0.001   0.378  0.646  0.165
+AS Z2 (ES 2.5%)       -0.334 -0.573   -0.201   0.002 -0.035 -0.033
+MF mean exc. resid    -0.207 -0.488   -0.157   -0.13 -0.057 -0.052
+MF p                   0.023    0.0    0.023   0.065  0.243  0.269
+Avg FZ0 (2.5%)         2.147  1.978    1.923   1.917   1.92  1.921
+Avg tick loss (1%)     0.117  0.099    0.095   0.095  0.095  0.096
+Basel exc. last 250d       6      7        3       4      4      2
+DM stat vs best (FZ0)  4.895  2.997    0.726     NaN  2.151  0.664
+DM p vs best (FZ0)       0.0  0.003    0.468     NaN  0.031  0.507
+In 90% MCS (FZ0)       False  False     True    True  False   True
+MCS p-value (FZ0)      0.002  0.002    0.774     1.0  0.085  0.774
+In 90% MCS (tick 1%)   False  False     True    True   True   True
+Window   COVID 2020  GFC 2008-09  Hormuz 2026  Oil glut 2014-16  Russia-Ukraine 2022
+Model                                                                               
+EVT            2.94         0.40         1.41              1.47                 1.36
+EWMA           5.88         1.20         2.11              2.70                 2.26
+FHS            2.94         0.40         2.82              1.23                 1.36
+GARCH-t        2.94         0.40         2.11              1.72                 1.81
+GJR-st         2.94         0.40         2.82              1.47                 1.36
+HS             8.82         7.57         4.23              5.16                 1.36
+Window   COVID 2020  GFC 2008-09  Hormuz 2026  Oil glut 2014-16  Russia-Ukraine 2022
+Model                                                                               
+EVT           4.153        2.311        2.474             2.217                2.157
+EWMA          4.666        2.282        2.521             2.335                2.204
+FHS           3.971        2.340        2.603             2.189                2.230
+GARCH-t       4.289        2.333        2.557             2.225                2.189
+GJR-st        3.948        2.315        2.581             2.180                2.224
+HS            7.387        3.675        3.735             2.643                2.128
+Window   COVID 2020  GFC 2008-09  Hormuz 2026  Oil glut 2014-16  Russia-Ukraine 2022
+Model                                                                               
+EVT            1.96         0.80         4.23              0.98                 0.90
+EWMA           1.96         1.20         2.82              1.47                 1.36
+FHS            1.96         2.39         4.93              1.47                 1.81
+GARCH-t        1.96         0.80         4.23              0.74                 0.45
+GJR-st         1.96         1.20         4.93              0.98                 1.81
+HS             8.82         6.37         5.63              5.16                 0.00
+     Model       APC  Breach long (%)  Breach short (%)  Mean margin long (% notional)  Peak/trough  Max 5d incr. (%)  Max 30d incr. (%)  Hormuz breaches long  Hormuz breaches short  Hormuz max 30d incr. (%)  Hormuz mean margin long  Hormuz max 30d incr. short (%)  Hormuz mean margin short
+0    HS-1y      Base             1.72              1.27                           9.27        12.64             98.65             299.44                     5                      8                     79.28                    14.07                           74.15                     11.79
+1    HS-1y  Buffer25             1.25              0.95                          10.18        10.11             98.65             299.44                     5                      8                     79.28                    14.07                           74.15                     11.79
+2    HS-1y  Stress25             0.66              0.51                          11.79         6.00             94.24             280.62                     0                      3                     34.87                    18.97                           30.25                     16.03
+3    HS-1y  Floor10y             0.90              0.68                          10.92         4.62             98.65             299.44                     4                      8                     63.87                    14.23                           24.65                     11.83
+4     EWMA      Base             2.28              1.37                           7.76        34.47            217.58             498.12                     1                      6                    210.15                    14.95                          210.15                     14.95
+5     EWMA  Buffer25             1.52              0.90                           8.86        27.57            192.04             444.28                     1                      3                    172.71                    16.94                          172.71                     16.94
+6     EWMA  Stress25             0.38              0.26                          13.72        12.62            151.66             409.14                     0                      0                     43.11                    28.89                           43.11                     28.89
+7     EWMA  Floor10y             0.71              0.54                          10.33        10.20            217.58             491.87                     1                      6                    115.36                    14.98                          115.36                     14.98
+8   GJR-st      Base             1.07              0.97                           9.23        27.92            202.91             442.40                     0                      8                    193.22                    15.90                          197.22                     13.35
+9   GJR-st  Buffer25             0.54              0.58                          10.57        22.33            187.59             442.40                     0                      7                    193.22                    18.05                          197.22                     15.17
+10  GJR-st  Stress25             0.21              0.19                          15.60        10.71            169.51             442.40                     0                      0                     52.43                    31.11                           49.87                     27.33
+11  GJR-st  Floor10y             0.61              0.47                          10.81        11.07            202.91             442.40                     0                      7                    170.37                    15.92                          170.85                     13.46
+12     FHS      Base             1.04              1.05                           9.34        28.05            202.11             453.66                     0                      8                    188.82                    15.79                          197.12                     12.95
+13     FHS  Buffer25             0.57              0.60                          10.69        22.44            185.92             453.66                     0                      7                    188.82                    17.93                          197.12                     14.70
+14     FHS  Stress25             0.20              0.17                          15.80        11.38            167.07             453.66                     0                      0                     51.10                    30.82                           46.74                     26.69
+15     FHS  Floor10y             0.61              0.51                          10.83        10.95            202.11             453.66                     0                      7                    164.55                    15.81                          155.04                     13.08
+16     EVT      Base             1.10              0.88                           9.45        34.06            202.54             551.69                     0                      5                    205.14                    17.47                          207.58                     13.85
+17     EVT  Buffer25             0.53              0.50                          10.80        27.25            182.22             517.27                     0                      4                    205.14                    19.86                          207.58                     15.75
+18     EVT  Stress25             0.17              0.13                          16.96        13.22            143.82             478.89                     0                      0                     38.51                    36.03                           36.13                     30.16
+19     EVT  Floor10y             0.57              0.40                          10.94        13.24            202.54             551.69                     0                      4                    123.56                    17.48                           95.94                     13.96
+tables: ['desc', 'cov_Brent', 'es_Brent', 'cov_WTI', 'es_WTI', 'sub_low', 'sub_up', 'sub_z2', 'hormuz', 'margin_full', 'margin_hormuz', 'params']
+wrote /home/claude/qfe/output/QFE_Oil_TailRisk_Margining_2026.docx
